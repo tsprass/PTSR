@@ -1,0 +1,14 @@
+# R / RStudio artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rd2pdf*
+*.tar.gz
+*.zip
+*.Rcheck/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
